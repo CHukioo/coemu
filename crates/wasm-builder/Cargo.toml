@@ -9,7 +9,7 @@ cargo_metadata = "0.18"
 console = "0.15"
 strum = { version = "0.25", features = ["derive"] }
 tempfile = "3.1"
-toml = "0.8"
+toml = "0.9"
 walkdir = "2.3"
 filetime = "0.2"
 wasm-opt = "0.116"
